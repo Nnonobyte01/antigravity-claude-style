@@ -1,0 +1,10 @@
+# Per-user state written at runtime
+config.json
+watch.log
+.watch.pid
+.build/
+
+node_modules/
+
+# Local notes
+RELEASE_PROMPT.md
